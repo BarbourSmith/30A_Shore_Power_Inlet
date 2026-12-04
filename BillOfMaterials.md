@@ -2,3 +2,7 @@
 # Bill Of Materials 
  |Part|Number Needed|Price|Source| 
  |----|----------|-----|-----|
+|Nilight 30 A RV shore power inlet, 125 V, NEMA L5-30P (50397RV)|1|$19.54|[Amazon](https://www.amazon.com/dp/B0CPSHZDF4?tag=maslowcnc01-20)|
+|Total: |1|$19.54| |
+
+_Amazon links in this list are affiliate links to fund development_
